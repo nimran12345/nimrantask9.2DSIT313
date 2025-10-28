@@ -1,0 +1,48 @@
+.code-editor {
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  overflow: hidden;
+  background: white;
+}
+
+.editor-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  background-color: #f5f5f5;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.editor-header label {
+  font-weight: 500;
+  color: #333333;
+}
+
+.language-select {
+  padding: 0.5rem;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  background-color: white;
+  font-size: 0.875rem;
+  cursor: pointer;
+}
+
+.language-select:focus {
+  outline: none;
+  border-color: #2196F3;
+}
+
+.CodeMirror {
+  height: 400px;
+  font-size: 14px;
+}
+
+.CodeMirror-gutters {
+  background-color: #263238;
+  border-right: 1px solid #37474f;
+}
+
+.CodeMirror-linenumber {
+  color: #546e7a;
+}
